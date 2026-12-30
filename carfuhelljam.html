@@ -9,7 +9,7 @@
             border-color: mediumorchid darkorchid;
             border-style: solid;
             border-width: 5px;
-            color: black;
+            box-sizing: border-box
         }
 
         div.looksLikeButton:hover {
@@ -19,12 +19,13 @@
 
         div.projectsBox {
             display: grid;
-            grid-template-columns: 33.33% 33.33% 33.33%;
+            grid-template-columns: 25% 25% 25% 25%;
             justify-content: center;
             border-style: solid;
             border-width: 1px;
             padding: 2px;
-            gap: 1px
+            gap: 1px;
+            grid-auto-rows: 1fr;
         }
 
         div.projectSquare {
@@ -32,7 +33,8 @@
             border-color: mediumorchid darkorchid;
             border-style: solid;
             border-width: 5px;
-            color: black;
+            text-align: center;
+            box-sizing: border-box;
         }
 
         div.projectSquare:hover {
@@ -42,92 +44,114 @@
 
         a.noUnderline {
             text-decoration: none;
+            display: inline-block;
+            color: black;
+            width: 100%;
+            height: 100%;
         }
     </style>
 </head>
 
-<body style="height:100%">
-    <h1>Maenad Games</h1>
-    <div style="border-style:solid;border-width:1px;padding:1px;">
-        <center>
-            <div class="looksLikeButton">
-            <a class="noUnderline" href="https://www.maenadgames.com">
-                Home
-                </a>
-            </div>
-            
-            <div class="looksLikeButton">
-                <a class="noUnderline" href="https://twitter.com/CarfuHelljam">
-                    Twitter
-                </a>
-            </div>
+<body style="height:100%;background-color:#7F7F7F">
+    <table style="height:100%;border-style:solid;border-width:1px;border-collapse:collapse;">
+        <tr style="height:10%">
+            <td style="border-style:solid;border-width:1px;width:10%">
+                <img src="http://maenadgames.com/logo1.png" alt="Maenad Games" style="">
+            </td>
+            <td style="border-style:solid;border-width:1px;width:90%;vertical-align:bottom">
+                <div>Socials and contacts:</div>
+                <div class="looksLikeButton">
+                    <a class="noUnderline" href="https://twitter.com/CarfuHelljam">
+                        <img src="http://maenadgames.com/twit.png" alt="Twitter" style="height:100%;vertical-align:middle">
+                    </a>
+                </div>
 
-            <div class="looksLikeButton">
-                <a class="noUnderline" href="https://www.youtube.com/channel/UCgrgXFX_uJAxJ611godoP7g">
-                    Youtube
-                </a>
-            </div>
-            
-            <div class="looksLikeButton">
-                <a class="noUnderline" href="https://www.patreon.com/maenadgames">
-                    Patreon (game demos here!)
-                </a>
-            </div>
+                <div class="looksLikeButton">
+                    <a class="noUnderline" href="https://www.youtube.com/channel/UCgrgXFX_uJAxJ611godoP7g">
+                        <img src="http://maenadgames.com/yube.png" alt="Youtube" style="height:100%;vertical-align:middle">
+                    </a>
+                </div>
 
-            <div class="looksLikeButton" style="background-color:lightgrey;border-color:darkgrey grey">
-                maenadgames@gmail.com
-            </div>
-        </center>
-    </div>
-    <br>
+                <div class="looksLikeButton">
+                    <a class="noUnderline" href="https://www.patreon.com/maenadgames">
+                        <img src="http://maenadgames.com/payme.png" alt="Patreon" style="height:100%;vertical-align:middle">
+                    </a>
+                </div>
 
-    <h2>Car-Fu Helljam</h2>
-    <p>Car-Fu Helljam is a hybrid car combat and skating game set in Scramble City, a futuristic utopian version of Sydney Australia in the year 6969. Due to the invention of consciousness-safe-cloning, the entire population of earth is now conditionally immortal. Humanity has grown lax and carefree, and almost the entirety of the human experience now revolves around leisure. However, utopia is a fickle thing to manage. It is not a milestone that society simply needs to attain once, but instead an ongoing state that needs to be maintained. An increasing disregard for life and limb has caused cloning resources to run thin, and humanity's ever-increasing list of newly invented hobbies and pastimes contains more and more blood-sports by the minute. At the heart of this lies Car-Fu, an underground motor sport in which practicioners drive haunted monster trucks in style competitions and battle. The Car-Fu community is divided between passionate motor artists and uncaring daredevils, both of whom fiercely compete with each other to decide the reuptation of their artform. The very future of underground art in Scramble City is uncertain, but only one thing is known: The future will be decided in the underworld itself, at the Hell Jam Tournament. </p>
-    <h3>Inspirations:</h3>
-    <p>Car-Fu Helljam belongs to the Grind Fiction genre, and is artistically inspired by media like Jet Set Radio, Bomb Rush Cyberfunk, The World Ends With You, Panty & Stocking with Garterbelt, and the art of Jamie Hewlett. The immortality-related parts of the storyline are inspired by works of speculative fiction like 17776 by Jon Bois, and the End Of Death SCP Canon.</p>
-    <h3>Gameplay:</h3>
-    <p>Gameplay will involve skating (in cars) to accumulate points via performing tricks, highly mobile combat (in cars), acrobatic racing (in cars), traversing a dense and lively futuristic Sydney (in cars or on foot if you want), collecting parts and weapons to customize your car in cartoonish and unrealistic ways, character customization, and a story mode. </p>
-    <h3>Links:</h3>
-    <p><a href="https://www.patreon.com/maenadgames">Patreon (demo link is in here!!!)</a></p>
-    <h3>Images:</h3>
-    <p>pictures coming later lol. just watch the videos below</p>
-    <h3>Videos:</h3>
-    <h1><a href="https://youtu.be/4WCCKqlxVMY?si=D3laMkAK3yIT77zd">Demo Announcement (demo link is in here!!!)</a></h1><br>
-    <a href="https://youtu.be/P9VcZHr8QLs?si=GfhVmwP9BGYYaoP2">Animated short featuring two of the main characters</a><br>
-    <a href="https://youtu.be/kwhCMsXx-Zc?si=tyxszwKL1dgvsDUM">Announcement video for old demo (unavailable due to suck! play the new demo its better)</a><br>
-    <a href="https://youtu.be/XJEjeWrtpak?si=7EBHFlcAXgETwlNb">I can't explain this one</a><br>
-    <a href="https://youtu.be/N9pb1qyLWTs?si=XqToBuYvX_Y5D0or">Original proof of concept video (slightly outdated due to attempts at mitigating scope creep, but there's still plenty of good info in here)</a><br><br>
-    <div style="border-style:solid;border-width:1px;padding:1px;">
-        <center>
-            <div class="looksLikeButton">
-            <a class="noUnderline" href="https://www.maenadgames.com">
-                Home
-                </a>
-            </div>
-            
-            <div class="looksLikeButton">
-                <a class="noUnderline" href="https://twitter.com/CarfuHelljam">
-                    Twitter
-                </a>
-            </div>
+                <div class="looksLikeButton">
+                    <a class="noUnderline" href="mailto:maenadgames@gmail.com">
+                        <img src="http://maenadgames.com/email.png" alt="Email" style="height:100%;vertical-align:middle">
+                    </a>
+                </div>
 
-            <div class="looksLikeButton">
-                <a class="noUnderline" href="https://www.youtube.com/channel/UCgrgXFX_uJAxJ611godoP7g">
-                    Youtube
-                </a>
-            </div>
-            
-            <div class="looksLikeButton">
-                <a class="noUnderline" href="https://www.patreon.com/maenadgames">
-                    Patreon (game demos here!)
-                </a>
-            </div>
-
-            <div class="looksLikeButton" style="background-color:lightgrey;border-color:darkgrey grey">
-                maenadgames@gmail.com
-            </div>
-        </center>
-    </div>
+                somebody please hire me, solodev is hell
+            </td>
+        </tr>
+        <tr style="height:90%;vertical-align:top;">
+            <td style="border-style:solid;border-width:1px;padding:1px;width:10%">
+                Navigation:
+                <div class="looksLikeButton" style="width:100%;box-sizing:border-box">
+                    <a class="noUnderline" href="https://www.maenadgames.com">
+                        Homepage
+                    </a>
+                </div>
+                <br>
+                <div class="looksLikeButton" style="background-color:lightgrey;border-color:darkgrey grey;width:100%;box-sizing:border-box">
+                        Car-Fu
+                </div>
+                <br>
+                <div class="looksLikeButton" style="background-color:lightgrey;border-color:darkgrey grey;width:100%;box-sizing:border-box">
+                    Unannounced horror game
+                </div><br>
+                <div class="looksLikeButton" style="background-color:lightgrey;border-color:darkgrey grey;width:100%;box-sizing:border-box">
+                    Misc. Projects
+                </div><br>
+                <div class="looksLikeButton" style="background-color:lightgrey;border-color:darkgrey grey;width:100%;box-sizing:border-box">
+                    Unannounced irl games
+                </div><br>
+                <div class="looksLikeButton" style="background-color:lightgrey;border-color:darkgrey grey;width:100%;box-sizing:border-box">
+                    About me
+                </div>
+                <br>
+                Other stuff (not mine):
+                <br>
+                <div class="looksLikeButton" style="width:100%">
+                    <a class="noUnderline" href="https://crouton.net/">
+                        crouton
+                    </a>
+                </div>
+                <div class="looksLikeButton" style="width:100%;">
+                    <a class="noUnderline" href="https://motherfuckingwebsite.com/">
+                        website about why my website looks like this
+                    </a>
+                </div>
+            </td>
+            <td style="border-style:solid;border-width:1px;padding:1px;width:90%">
+                <h2>Car-Fu Helljam</h2>
+                <p>Car-Fu Helljam is a hybrid car combat and skating game set in Scramble City, a futuristic utopian version of Sydney Australia in the year 6969. Due to the invention of consciousness-safe-cloning, the entire population of earth is now conditionally immortal. Humanity has grown lax and carefree, and almost the entirety of the human experience now revolves around leisure. However, utopia is a fickle thing to manage. It is not a milestone that society simply needs to attain once, but instead an ongoing state that needs to be maintained. An increasing disregard for life and limb has caused cloning resources to run thin, and humanity's ever-increasing list of newly invented hobbies and pastimes contains more and more blood-sports by the minute. At the heart of this lies Car-Fu, an underground motor sport in which practicioners drive haunted monster trucks in style competitions and battle. The Car-Fu community is divided between passionate motor artists and uncaring daredevils, both of whom fiercely compete with each other to decide the reuptation of their artform. The very future of underground art in Scramble City is uncertain, but only one thing is known: The future will be decided in the underworld itself, at the Hell Jam Tournament. </p>
+                <h3>Inspirations:</h3>
+                <p>Car-Fu Helljam belongs to the Grind Fiction genre, and is artistically inspired by media like Jet Set Radio, Bomb Rush Cyberfunk, The World Ends With You, Panty & Stocking with Garterbelt, and the art of Jamie Hewlett. The immortality-related parts of the storyline are inspired by works of speculative fiction like 17776 by Jon Bois, and the End Of Death SCP Canon.</p>
+                <h3>Gameplay:</h3>
+                <p>Gameplay will involve skating (in cars) to accumulate points via performing tricks, highly mobile combat (in cars), acrobatic racing (in cars), traversing a dense and lively futuristic Sydney (in cars or on foot if you want), collecting parts and weapons to customize your car in cartoonish and unrealistic ways, character customization, and a story mode. </p>
+                <h3>Links:</h3>
+                <p><a href="https://www.patreon.com/maenadgames">Patreon (demo link is in here!!!)</a></p>
+                <h3>Images:</h3>
+                <p>pictures coming later lol. just watch the videos below</p>
+                <h3>Videos:</h3>
+                <h1><a href="https://youtu.be/4WCCKqlxVMY?si=D3laMkAK3yIT77zd">Demo Announcement (demo link is in here!!!)</a></h1><br>
+                <a href="https://youtu.be/P9VcZHr8QLs?si=GfhVmwP9BGYYaoP2">Animated short featuring two of the main characters</a><br>
+                <a href="https://youtu.be/kwhCMsXx-Zc?si=tyxszwKL1dgvsDUM">Announcement video for old demo (unavailable due to suck! play the new demo its better)</a><br>
+                <a href="https://youtu.be/XJEjeWrtpak?si=7EBHFlcAXgETwlNb">I can't explain this one</a><br>
+                <a href="https://youtu.be/N9pb1qyLWTs?si=XqToBuYvX_Y5D0or">Original proof of concept video (slightly outdated due to attempts at mitigating scope creep, but there's still plenty of good info in here)</a><br><br>
+                <br>
+                btw you dont have the right to feed anything related to or belonging to maenad games into an ai agent or prompt, nor do you have the right to ai-generate anything related to or belonging to maenad games
+                <br>
+                ok cool
+                <br>
+                © Maenad Games
+            </td>
+        </tr>
+    </table>
 </body>
 
 </html>
